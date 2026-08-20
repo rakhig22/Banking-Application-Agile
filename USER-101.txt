@@ -1,0 +1,6 @@
+Jira Story ID: USER-101
+
+Title: User Login Functionality
+
+As a user, I want to log in using my username and password
+so that I can securely access my banking account.
